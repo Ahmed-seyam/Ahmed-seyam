@@ -26,4 +26,4 @@ Most client code is private. Case studies: **[seyam-tech.vercel.app](https://sey
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-seyam-tech) · [Portfolio](https://seyam-tech.vercel.app) · a-seyam@outlook.com
+[LinkedIn](https://www.linkedin.com/in/ahmed-seyam-tech) · [Portfolio](https://seyam-tech.vercel.app) · [Upwork](https://www.upwork.com/freelancers/ahmedsayam) · a-seyam@outlook.com
